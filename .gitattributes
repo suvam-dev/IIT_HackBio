@@ -1,0 +1,2 @@
+# Notebooks are mostly embedded base64 chart/HTML outputs (90-98%)
+*.ipynb linguist-detectable=false
